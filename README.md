@@ -13,7 +13,7 @@
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![HTML5](https://img.shields.io/badge/-HTML5-1a1a1a?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/-CSS3-1a1a1a?style=flat-square&logo=css3&logoColor=%231572B6)
+![CSS3](https://img.shields.io/badge/CSS3-1a1a1a?style=flat-square&logo=css)
 ![Git](https://img.shields.io/badge/-Git-1a1a1a?style=flat-square&logo=git&logoColor=F05032)
 ![Python](https://img.shields.io/badge/-Python-1a1a1a?style=flat-square&logo=python&logoColor=3776AB)
 ![MySQL](https://img.shields.io/badge/-MySQL-1a1a1a?style=flat-square&logo=mysql&logoColor=%234479A1)
